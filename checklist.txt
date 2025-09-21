@@ -1,0 +1,13 @@
+Environment Checklist for Django Project
+
+1. Python version: 3.13.7
+2. Virtual environment (.venv) active: Yes
+   Command used: .venv\Scripts\activate
+3. Django version: 5.2.6
+   Command used: python -m django --version
+4. Runserver working: Yes
+   Command used: python manage.py runserver
+   Browser tested at: http://127.0.0.1:8000/
+5. Git remote set: Yes
+   Command used: git remote -v
+   Remote URL: https://github.com/jessnie/IT373-Week1-Django
